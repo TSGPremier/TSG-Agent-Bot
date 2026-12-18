@@ -295,7 +295,7 @@
       strong: ["monthly payment", "monthly payments", "monthly fee", "monthly fees", "monthly dues", "monthly charge", "monthly cost", "monthly billing", "billed monthly", "pay monthly", "per month", "a month", "each month", "every month", "monthly", "recurring", "set up payment", "set up my payment", "payment setup", "payment set up", "how do i pay"],
       kw: ["payment", "billed", "billing"],
       a: function () {
-        return "<p><b>We only have one low monthly fee, and it covers everything.</b> The payment is set up on your agent profile page and is billed as a recurring monthly payment. Different plans offer different monthly payment amounts.</p>" + TALK;
+        return "<p><b>We only have one low monthly fee, and it covers everything.</b></p>" + TALK;
       },
       chips: ["Any other fees?", "What if my card expires?"],
     },
