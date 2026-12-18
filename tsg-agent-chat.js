@@ -282,6 +282,15 @@
       chips: ["Is there a cap?", "Are there quotas?", "Run my numbers"],
     },
     {
+      id: "deskfee",
+      strong: ["desk fee", "desk fees", "monthly desk", "office fees", "tech fee", "tech fees", "technology fee", "fee that agents must pay", "fees that agents must pay", "fees agents must pay", "fees agents pay", "fee agents pay", "what fees do agents pay", "fees do i have to pay", "fees must i pay", "what fees do i pay", "required fee", "required fees", "mandatory fee", "mandatory fees", "fees i must pay", "fee i must pay", "fees will i pay"],
+      kw: ["desk", "must", "mandatory", "required"],
+      a: function () {
+        return "<p><b>We only have one low monthly fee, and it covers everything.</b></p>" + TALK;
+      },
+      chips: ["How does the monthly payment work?", "Is there a cap?"],
+    },
+    {
       id: "monthlypay",
       strong: ["monthly payment", "monthly payments", "monthly fee", "monthly fees", "monthly dues", "monthly charge", "monthly cost", "monthly billing", "billed monthly", "pay monthly", "per month", "a month", "each month", "every month", "monthly", "recurring", "set up payment", "set up my payment", "payment setup", "payment set up", "how do i pay"],
       kw: ["payment", "billed", "billing"],
@@ -292,7 +301,7 @@
     },
     {
       id: "fees",
-      strong: ["tech fee", "desk fee", "fees", "cost to join", "membership fee", "how much does it cost", "what does it cost", "start up fee", "startup fee", "sign up fee", "onboarding fee"],
+      strong: ["fees", "cost to join", "membership fee", "how much does it cost", "what does it cost", "start up fee", "startup fee", "sign up fee", "onboarding fee"],
       kw: ["fee", "cost", "charge", "expense", "price", "royalty", "franchise"],
       a: function () {
         return "<p><b>Simple, and nothing hidden.</b></p><ul>" +
